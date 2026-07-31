@@ -1,0 +1,43 @@
+import {StyleSheet} from 'react-native'
+
+export const commonStyles = StyleSheet.create({
+    container:{
+        paddingHorizontal:20,
+        paddingVertical:15
+    },
+    flexRow:{
+        display:'flex',
+        flexDirection:'row',
+        alignItems:'center',
+        gap:7,
+    },
+    flexCol:{
+        display:'flex',
+        flexDirection:'column',
+        justifyContent:'center',
+        alignItems:'center',
+    },
+    heading:{
+        fontSize:20,
+        fontWeight:600
+    },
+    box:{
+        backgroundColor:'white',
+        paddingVertical:15,
+        paddingHorizontal:10,
+        borderRadius:20,
+        borderColor:'#dcece2',
+        borderWidth:1,
+        marginVertical:4,
+    },
+    boxHeading:{
+        fontSize:15,
+        fontWeight:600
+    },
+    downloadBtn:{
+        backgroundColor:'#25d366',
+        borderRadius:20,
+        paddingVertical:10,
+        paddingHorizontal:20,
+    }
+})
