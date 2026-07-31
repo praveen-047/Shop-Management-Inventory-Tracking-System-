@@ -1,50 +1,155 @@
-# Welcome to My Expo app 👋
+# 📱 CMR - Shop Management System
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A cross-platform mobile application built with **React Native** to help small and medium-sized businesses manage their daily operations efficiently. The application provides stock management, sales tracking, payment management, employee attendance, business analytics, and bill management in a single platform.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- 📦 Manage inventory and stock purchases.
+- 💰 Track daily sales, expenses, profit, and payment modes.
+- 📊 Interactive dashboards with charts and business analytics.
+- 👥 Employee management and attendance tracking.
+- 🧾 Bill and payment management with pending payment tracking.
+- 📈 Generate weekly sales reports and share reports instantly.
+- 📱 Clean and responsive mobile UI for Android devices.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 📸 Screenshots
 
-In the output, you'll find options to open the app in a
+### 📊 Business Dashboard
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-31 at 11 22 20 AM (2)" src="https://github.com/user-attachments/assets/b85a9ad5-d22b-461c-a1ca-579dcab25949" />
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 📈 Reports
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-31 at 11 22 20 AM (2)" src="https://github.com/user-attachments/assets/c438832e-9f94-45f6-a052-6980310d4bf1" />
 
-## Get a fresh project
+---
 
-When you're ready, run:
+### 👥 Employee Management
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-31 at 11 22 20 AM (1)" src="https://github.com/user-attachments/assets/d73d7fcc-0473-4966-8fee-4ad9bbc50ce5" />
+---
 
-```bash
-npm run reset-project
+### 📦 Inventory Management
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-31 at 11 22 19 AM" src="https://github.com/user-attachments/assets/1f6418a9-2d76-4624-a62c-0f0429c796b4" />
+
+---
+
+## 🚀 Core Modules
+
+### 📦 Stock Management
+
+- Add and manage stock inventory
+- Track purchased quantity
+- Pending payment management
+- Mark supplier payments as completed
+
+### 💰 Sales & Payments
+
+- Daily sales tracking
+- Cash and UPI payment tracking
+- Net profit calculation
+- Expense management
+
+### 📊 Analytics
+
+- Sales dashboard
+- Payment mode distribution
+- Expense breakdown
+- Weekly sales summary
+- Interactive charts and reports
+
+### 👥 Employee Management
+
+- Add employees
+- Employee profile management
+- Daily attendance tracking
+- Present / Absent / Half-day status
+
+### 🧾 Reports
+
+- Weekly business reports
+- Sales summary
+- Expense reports
+- Share reports directly
+
+---
+
+## 🛠 Tech Stack
+
+- React Native
+- JavaScript
+- React Navigation
+- Expo
+- React Native Charts
+- GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+frontend/
+│
+├── app/                 # App screens and Expo Router routes
+├── assets/              # Images, icons, fonts, and static assets
+├── components/          # Reusable UI components
+├── dummyData/           # Sample/mock data
+├── styles/              # Global styles and theme files
+├── utils/               # Utility and helper functions
+│
+├── app.json             # Expo configuration
+├── package.json         # Project dependencies
+├── tsconfig.json        # TypeScript configuration
+├── README.md
+└── ...
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## ⚙️ Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/yourusername/cmr-shop-management.git
+```
 
-## Join the community
+Install dependencies
 
-Join our community of developers creating universal apps.
+```bash
+npm install
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Start the application
+
+```bash
+npx expo start
+```
+
+Run on Android
+
+```bash
+npx expo run:android
+```
+
+---
+
+## 📌 Future Enhancements
+
+- Barcode Scanner
+- Customer Management
+- Invoice Generation
+- Push Notifications
+- Multi-shop Support
+- Authentication & Role Management
+
+---
+
+## 👨‍💻 Author
+
+**Praveen S**
+
+React Native Developer | MERN Stack Developer
